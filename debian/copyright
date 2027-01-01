@@ -5,7 +5,7 @@ Upstream-Contact: Christian Schulte <cs@schulte.it>
 Files:
  *
 Copyright:
- 2018-2026 Christian Schulte <cs@schulte.it>
+ 2018-2027 Christian Schulte <cs@schulte.it>
 License: ISC
 
 Files:
@@ -53,7 +53,7 @@ License: ISC
 Files:
  debian/*
 Copyright:
- 2026 Christian Schulte <cs@schulte.it>
+ 2026-2027 Christian Schulte <cs@schulte.it>
 License: ISC
 
 Files:
